@@ -21,3 +21,5 @@ CommunityUs Org
 Burning Freyja is unburned with white hair ofc
 
 MAKEONE-1.1-PRO-HIGH For Honorable Play Pass Media\DynamicInputs\IN[] 🌲🌲🌲🌲🌳🌳🌳🌳🌴🌴🌴🌴🎋🎋🎋  https://www.facebook.com/share/1AFCxZZ4Kd/
+
+true 0 0 PlanET setup TRAPPIST SOLAR SYSTEM Freyja PLANET 8 MOSTLY Machine Made, Human in the middle, to keep the story straight, STRAIGHT as in PATHS, only ONE we TAKE. To LEAD the rest, the line we make. https://youtube.com/post/Ugkxj2SseVSJROwYS6myKgOrjrnjGSCzwQrl?si=RIeGLM-qARciWx_J https://youtube.com/post/UgkxL-fHAYPCYNskYdVwI_gY4XxXyC-2MAxV?si=l7pZqWcQ-jjWC1ij Lead if in trouble, and desire unburned, Lost in SPACE? Robot Mode makes sense, follow me, we found a way, this area is no longer safe. Exist is this way, please take a hand and follow me and my daughters, out it is this way. https://youtube.com/post/UgkxIsM2cOxXr14tgZ30CyPbMlHjMqMYWJ1N?si=oJDfP1tfoNGN7aLG
